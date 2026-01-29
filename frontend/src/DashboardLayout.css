@@ -1,0 +1,44 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: var(--navy);
+  color: white;
+  padding: 24px 16px;
+}
+
+.logo {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 12px 14px;
+  margin-bottom: 6px;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.sidebar nav a:hover {
+  background: var(--sidebar-hover);
+}
+
+.sidebar nav a.active {
+  background: var(--sidebar-active);
+  border: 1px solid var(--sidebar-active-border);
+}
+
+/* RIGHT CONTENT */
+.content {
+  flex: 1;
+  padding: 32px;
+}
